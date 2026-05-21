@@ -378,16 +378,17 @@
 .sb-mobile-brand {
     font-size: 0.88rem;
     font-weight: 700;
-    color: #fff;
+    color: var(--sb-accent);
+    letter-spacing: 0.01em;
 }
 
 .sb-toggle-btn {
     width: 38px;
     height: 38px;
-    background: rgba(0,0,0,0.05);
-    border: 1px solid var(--sb-border);
+    background: var(--sb-hover-bg);
+    border: 1px solid var(--sb-accent-border);
+    color: var(--sb-accent);
     border-radius: var(--sb-radius);
-    color: var(--sb-text);
     display: flex;
     align-items: center;
     justify-content: center;

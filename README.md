@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
@@ -57,3 +58,7 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# mantenna
+Mantenna adalah platform pelaporan keuangan koperasi berbasis web yang dirancang untuk meningkatkan transparansi dan akuntabilitas pengelolaan dana anggota. Nama ini diambil dari bahasa Sunda "Anten" yang berarti "Ada/Nyata", mencerminkan visi bahwa setiap data keuangan harus tercatat secara nyata dan dapat dipertanggungjawabkan.
+>>>>>>> ce20238edcd356d01863144286dd98ae764595b2
